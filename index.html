@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="يدعوكم لتناول طعام العشاء وحضور عقد قران أبنائهم — أمسية يوم الجمعة 11/12/2026">
+<meta name="description" content="بدعوتكم لتناول وجبة العشاء وحضور عقد قران أبنائهم — أمسية يوم الجمعة 11/12/2026 الساعة ٦ مساءً">
 <meta property="og:type" content="website"><meta property="og:url" content="https://alawnyyousif-tech.github.io/elias-altaf/">
 <meta property="og:title" content="دعوة عقد قران الياس &amp; الطاف">
-<meta property="og:description" content="يدعوكم لتناول طعام العشاء وحضور عقد قران أبنائهم — أمسية يوم الجمعة 11/12/2026">
+<meta property="og:description" content="بدعوتكم لتناول وجبة العشاء وحضور عقد قران أبنائهم — أمسية يوم الجمعة 11/12/2026 الساعة ٦ مساءً">
 <meta property="og:image" content="https://alawnyyousif-tech.github.io/elias-altaf/og.jpg"><meta property="og:image:secure_url" content="https://alawnyyousif-tech.github.io/elias-altaf/og.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="ar_AR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://alawnyyousif-tech.github.io/elias-altaf/og.jpg">
 <meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#5e1123"><link rel="icon" href="icon.jpg"><link rel="apple-touch-icon" href="icon.jpg">
@@ -490,14 +490,14 @@ const SB_URL = 'https://xhcxesxhixzbkvhlbepu.supabase.co';
 const SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhoY3hlc3hoaXh6Ymt2aGxiZXB1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzMjE2NjYsImV4cCI6MjExMTg5NzY2Nn0.xhHuzIO7jICrJDgDMlwUX381VElLQPb_KDscRwpOzeQ';
 
 Object.assign(TX, {
-  famR: ['آل أحمد محمد عبدالله', 'آل عمر عبدالله الباشاب'],
-  famL: ['آل عبدالمولى عبدالله محمد'],
-  invite: 'يدعوكم لتناول طعام العشاء وحضور عقد قران أبنائهم',
+  famR: ['آل أحمد وآل عمر عبدالله العوني'],
+  famL: ['آل عبدالله عبدالله محمد'],
+  invite: 'بدعوتكم لتناول وجبة العشاء وحضور عقد قران أبنائهم',
   groom: 'د/ الياس عبدالرحمن الياس',
   bride: 'د/ الطاف كرار الصديق',
   place: ['الجموعية', 'منزل مقدم شرطة/', 'كرار الصديق عبدالمولى'],
   day: 'الجمعة', date: '11/12/2026',
-  timeL: 'الزمان', time: 'أمسية يوم الجمعة'
+  timeL: 'الزمان', time: 'أمسية يوم الجمعة الساعة ٦ مساءً'
 });
 /* ===== DESIGN 03 — Burgundy Royal ===== */
 const DESIGN = {
@@ -577,8 +577,7 @@ const DESIGN = {
     T(ctx, TX.ayah2, C, 945, { f: 'Amiri Quran', size: ay, color: ink, base: 'alpha' });
     T(ctx, TX.honor, C, 1052, { f: 'Amiri', w: 700, size: 100, color: ink });
     const fs = fitSize(ctx, [...TX.famR, ...TX.famL], 'Amiri', 700, 70, 860);
-    T(ctx, TX.famR[0], 1712, 1215, { f: 'Amiri', w: 700, size: fs, color: ink, base: 'alpha' });
-    T(ctx, TX.famR[1], 1712, 1320, { f: 'Amiri', w: 700, size: fs, color: ink, base: 'alpha' });
+    T(ctx, TX.famR[0], 1712, 1268, { f: 'Amiri', w: 700, size: fs, color: ink, base: 'alpha' });
     T(ctx, TX.famL[0], 768, 1268, { f: 'Amiri', w: 700, size: fs, color: ink, base: 'alpha' });
     T(ctx, TX.invite, C, 1450, { f: 'Amiri', w: 400, size: 82, color: ink, maxW: 1700 });
     T(ctx, TX.groom, C, 1690, { f: 'Aref Ruqaa', w: 700, size: 124, grad: gl, maxW: 1000, shadow: ['rgba(20,0,5,.55)', 8, 3] });
@@ -589,8 +588,8 @@ const DESIGN = {
     const pf = fitSize(ctx, TX.place, 'Noto Naskh Arabic', 600, 52, 570);
     TX.place.forEach((l, i) => T(ctx, l, 1780, 2425 + i * 94, { ...val, size: pf, base: 'alpha' }));
     T(ctx, TX.date, 1170, 2495, { ...val, size: 66, dir: 'ltr' });
-    T(ctx, 'أمسية', 630, 2440, { ...val, size: 62 });
-    T(ctx, 'يوم الجمعة', 630, 2545, { ...val, size: 62 });
+    T(ctx, 'أمسية يوم الجمعة', 630, 2410, { ...val, size: 54, maxW: 440 });
+    T(ctx, 'الساعة ٦ مساءً', 630, 2530, { ...val, size: 60, maxW: 440 });
     T(ctx, TX.close, C, 2850, { f: 'Aref Ruqaa', w: 400, size: 112, color: ink, maxW: 1400 });
   }
 };
